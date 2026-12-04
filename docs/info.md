@@ -15,4 +15,4 @@ standard dlatch
 NA
 ## External hardware
 
-none
+NA
